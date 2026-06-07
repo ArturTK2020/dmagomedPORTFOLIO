@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+}
+
+header{
+    background-image: linear-gradient(#8B0000,#FF0000);
+    padding: 15px;
+    font-size: 35px;
+}
+
+.link-header{
+    color: #00008B;
+    text-decoration: none;
+}
+
+.name{
+   color: #00008B;
+   position: relative;
+   left: 200px;
+}
+
+footer{
+    background-image: linear-gradient(#8B0000,#FF0000);
+    padding: 15px;
+    font-size: 35px; 
+}
+
+li{
+    font-size: 25px;
+    color:#00008B;
+}
